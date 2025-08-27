@@ -1,0 +1,20 @@
+<html lang="pt-BR">
+<section>
+    <head>
+    <link rel="stylesheet" href="styles.css">
+    <title>Aluraflix</title>
+</head>
+
+<body>
+    <header>ALURAFLIX</header>
+
+    <h1>HOMEM ARANHA</h1>
+    <p>#homem-aranha</p>
+
+   <iframe width="560" height="315" src="https://www.youtube.com/embed/FX1_BVBdYFk?si=ie9v3ICQEA5oLUp5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</body> 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/p1m2BscOMt4?si=tlN_AyrlMYHHWm0a" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><iframe width="560" height="315" src="https://www.youtube.com/embed/p1m2BscOMt4?si=tlN_AyrlMYHHWm0a" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/RTzMbUycZT0?si=_-4kK2hc2d0jkATi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/v1XWroMe1Dc?si=HhcqBoOg8wErVyD5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/HJOMWAJZ-uY?si=_Q-YNh-v4IY0Mimm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
